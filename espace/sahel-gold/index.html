@@ -47,6 +47,34 @@ footer{background:var(--nuit);color:#8fa2b1;margin-top:60px;padding:28px 0}foote
 .dossier .w{position:relative}.dossier h1{color:#fff;margin:6px 0 8px;font-size:40px}.dossier .sous{color:#aebbc5}.dossier .k{font:700 12px ui-monospace,Menlo,monospace;letter-spacing:4px;color:var(--or)}
 .etat{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:#d4dde3;border:1px solid #33485c;border-radius:20px;padding:4px 12px;margin-top:10px}.etat i{width:8px;height:8px;border-radius:50%;background:#4cc38a;box-shadow:0 0 0 3px rgba(76,195,138,.2)}
 
+/* ── Refonte 26.12.2026 : style d'agence de recherche (noir, blanc, accent rouge, métadonnées en chasse fixe) ── */
+:root{--enc:#111;--acc:#e8401c;--gris:#6b6b6b;--filet:#d9d9d9;--mono:'IBM Plex Mono',Menlo,Consolas,'Liberation Mono',monospace;--sans:Inter,'Helvetica Neue',Arial,system-ui,sans-serif}
+body{background:#fff;color:var(--enc);font:15.5px/1.6 var(--sans)}a{color:var(--enc);text-decoration-color:var(--acc);text-underline-offset:3px}a:hover{color:var(--acc)}
+.top{background:#0a0a0a;color:#fff;border-bottom:3px solid var(--acc)}.top b{font:800 18px var(--sans);letter-spacing:3px;text-transform:uppercase}.top small{font:11px var(--mono);letter-spacing:1px;opacity:.6}
+.badge{font:11px var(--mono);letter-spacing:.5px;border:1px solid #444;border-radius:0;color:#ddd;text-transform:uppercase}
+h1{font:800 40px/1.08 var(--sans);letter-spacing:-.02em;margin:40px 0 10px}h2{font:800 22px/1.2 var(--sans);letter-spacing:-.01em;border:0;border-top:2px solid var(--enc);padding:12px 0 0;margin:44px 0 16px}
+h3{font-family:var(--sans)!important;font-weight:700!important;letter-spacing:-.01em}.sous{color:var(--gris);font-size:15px}
+.cat,.q b,.poste .o,.outil i,details.ind summary{font-family:var(--mono)!important;font-size:11px!important;letter-spacing:1.2px!important;text-transform:uppercase;color:var(--acc)!important;background:none!important;padding:0!important}
+.lettre{background:#fff;border:1px solid var(--enc);border-left:6px solid var(--acc);border-radius:0;box-shadow:none}.sig{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--gris)}
+.q,.outil,.poste,.carnet{background:#fff;border:1px solid var(--filet);border-top:2px solid var(--enc);border-radius:0;box-shadow:none!important;transform:none!important}
+.outil:hover,.poste:hover{border-top-color:var(--acc)}.outil b{color:var(--enc);font-weight:700}.poste .n{font:800 40px var(--sans);color:#ececec}.poste .r{color:#1f7a3a}
+.preuve{border-radius:0}.preuve div{font-family:var(--sans)}.preuve div:nth-child(1){background:#1f7a3a}.preuve div:nth-child(2){background:#c98a10}.preuve div:nth-child(3){background:#b3261e}
+table{border-radius:0;border-top:2px solid var(--enc)}th{background:#fff;color:var(--gris);font:600 11px var(--mono);letter-spacing:1px;text-transform:uppercase;border-bottom:1px solid var(--enc)}td{font-size:14px}
+.btn{background:var(--enc);border-radius:0;font:600 13px var(--sans);letter-spacing:.3px}.btn:hover{background:var(--acc)}.btn.l{background:#fff;color:var(--enc);border:1px solid var(--enc)}
+label input,label select,td input,td select,textarea{border-radius:0!important;border:1px solid #bbb!important;background:#fff!important}details.ind{background:#fafafa;border-left:2px solid var(--acc);border-radius:0}
+img{border-radius:0!important}figcaption,.legende{font:11.5px var(--mono);color:var(--gris)}
+.hero,.une{background:#0a0a0a!important;background-image:none!important}.hero h1,.une h1{font-size:52px;letter-spacing:-.03em}
+.chiffre,.stat{border-radius:0!important;border:0!important;border-top:2px solid var(--acc)!important;background:transparent!important;color:inherit}
+
+/* ── Refonte 26.12.2026 (dernière couche) ── */
+.hero{background:#0a0a0a!important;padding:84px 0 76px}.hero:before{display:none!important}.hero .k{font:600 11px var(--mono,Menlo);letter-spacing:3px;color:#e8401c}.hero h1{font:800 56px/1.02 Inter,'Helvetica Neue',Arial,sans-serif;letter-spacing:-.03em}.hero p{color:#cfcfcf}
+.chiffres div{border-radius:0!important;border:0!important;border-top:2px solid #e8401c!important;box-shadow:none!important;background:#fff}.chiffres b{font:800 36px Inter,'Helvetica Neue',Arial,sans-serif!important;color:#111;letter-spacing:-.02em}
+.carte{border-radius:0!important;border:1px solid #d9d9d9!important;border-top:2px solid #111!important}.carte:hover{border-top-color:#e8401c!important}.carte h3{font:700 18px Inter,'Helvetica Neue',Arial,sans-serif!important;letter-spacing:-.01em}.carte .m{font:600 11px Menlo,Consolas,monospace!important;letter-spacing:1.2px;color:#e8401c!important}
+.nav{border-bottom:1px solid #111!important;top:65px!important}.nav a.on{color:#e8401c!important;box-shadow:inset 0 -2px #e8401c}.nav .esp{border-radius:0!important;background:#111!important}.nav .esp:hover{background:#e8401c!important}
+h2:before,h2::before{display:none!important}h2{padding-left:0!important;border-left:0!important}
+.dossier{background:#0a0a0a!important;background-image:none!important}.dossier:before,.dossier:after{display:none!important}.dossier .k{color:#e8401c!important;font-family:Menlo,Consolas,monospace}
+.av{border-radius:0!important;background:#111!important;font-family:Inter,'Helvetica Neue',Arial,sans-serif!important}.bandeau{background:#fff6f3!important;border-bottom:1px solid #e8401c!important;color:#7a2a14!important}
+
 .missions{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px;margin-top:6px}
 .mission{position:relative;display:flex;flex-direction:column;min-height:270px;background:#0c1824;color:#d9d2c3;border-radius:16px;padding:22px 22px 18px;text-decoration:none;overflow:hidden;
  box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 10px 30px -18px rgba(12,24,36,.8);transition:transform .2s,box-shadow .2s}
@@ -78,6 +106,10 @@ footer{background:var(--nuit);color:#8fa2b1;margin-top:60px;padding:28px 0}foote
 .barre .w{display:flex;gap:10px;align-items:center}.barre .prog{flex:1;height:6px;background:#e2dccf;border-radius:3px;overflow:hidden}.barre .prog i{display:block;height:100%;background:var(--c);width:0;transition:width .3s}
 @media(max-width:860px){.fiche{grid-template-columns:1fr 1fr}.mbanner .w{grid-template-columns:1fr}.mbanner .emb{display:none}.qq .aux{grid-template-columns:1fr}}
 @media print{.top,.barre,footer,.cta{display:none}.qsec{break-inside:avoid;border:0}body{background:#fff}}
+
+/* Refonte 26.12.2026 : bandeaux de mission noirs, couleur de mission en filet */
+.mbanner{background:#0a0a0a!important;border-top:4px solid var(--c)}.mbanner:before{display:none!important}.mbanner h1{font-family:Inter,'Helvetica Neue',Arial,sans-serif!important;font-weight:800;letter-spacing:-.02em}
+.mission{border-radius:0!important;border-top:3px solid var(--c)!important}.mission:before{opacity:.12!important}
 .aide{margin:6px 0 0;font-size:13.5px}.aide details{display:inline-block;margin-right:10px}.aide summary{cursor:pointer;color:var(--c,#0d6b7c);font-weight:600}
 .aide details[open]{display:block;background:#fff8e6;border:1px solid #ecd9a6;border-radius:6px;padding:6px 10px;margin:6px 0}.aide a{color:var(--c,#0d6b7c)}
 .corr{background:#e7f3ea;border-left:4px solid #2e7d4f;padding:8px 12px;margin-top:8px;font-size:14px;border-radius:4px}
